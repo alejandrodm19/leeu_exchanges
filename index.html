@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leeu Exchanges | Creative Agency</title>
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="./public/css/index.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="header__logo" aria-label="AETHER Home">
+                <img src="./public/images/leeu-logo-removebg-preview.png" alt="AETHER Logo" class="header__logo-img">
+                <span class="header__logo-text">Leeu Exchanges</span>
+            </a>
+
+            <nav class="header__nav" aria-label="Main Navigation">
+                <a href="#services" class="header__nav-link">Services</a>
+                <a href="#work" class="header__nav-link">Work</a>
+                <a href="#contact" class="header__nav-link">Contact</a>
+                <a href="#contact" class="btn btn--primary">Get Started</a>
+            </nav>
+
+            <button class="header__menu-btn" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobileDrawer">
+        <button class="mobile-nav-drawer__close" id="drawerClose" aria-label="Close Navigation Menu">
+            <span class="material-symbols-outlined" style="font-size: 32px;">close</span>
+        </button>
+        <a href="#services" class="mobile-nav-drawer__link">Services</a>
+        <a href="#work" class="mobile-nav-drawer__link">Work</a>
+        <a href="#contact" class="mobile-nav-drawer__link">Contact</a>
+        <a href="#contact" class="btn btn--primary btn--large">Get Started</a>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero__bg" aria-hidden="true">
+                <div class="hero__glow-1"></div>
+                <div class="hero__glow-2"></div>
+            </div>
+
+            <div class="container hero__content">
+                <span class="eyebrow">Creative Agency</span>
+                <h1 class="hero__title">
+                    Elevating Brands through <span>Strategic</span> Creativity
+                </h1>
+                <p class="hero__desc">
+                    We blend data-driven strategy with cinematic storytelling to create digital experiences that
+                    resonate, convert, and endure.
+                </p>
+                <div class="hero__actions">
+                    <a href="#contact" class="btn btn--primary btn--large">Get in Touch</a>
+                    <a href="#work" class="btn btn--secondary btn--large">View Portfolio</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="services__header reveal-on-scroll">
+                    <div class="services__title-wrapper">
+                        <span class="eyebrow">Capabilities</span>
+                        <h2 class="services__title">How we define the next generation of brands.</h2>
+                    </div>
+                    <div class="services__desc-wrapper">
+                        <p class="services__desc">
+                            Our holistic approach ensures that every touchpoint of your brand is aligned with your core
+                            values and business objectives.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="services__grid">
+                    <!-- Marketing Card -->
+                    <div class="service-card reveal-on-scroll">
+                        <span class="material-symbols-outlined service-card__icon" aria-hidden="true">trending_up</span>
+                        <h3 class="service-card__title">Marketing</h3>
+                        <p class="service-card__desc">
+                            Growth-focused strategies that leverage precision targeting and creative optimization to
+                            scale your impact.
+                        </p>
+                        <a href="#contact" class="service-card__cta">
+                            Strategy Focus <span class="material-symbols-outlined"
+                                style="font-size: 16px;">arrow_forward</span>
+                        </a>
+                    </div>
+
+                    <!-- Branding Card -->
+                    <div class="service-card reveal-on-scroll">
+                        <span class="material-symbols-outlined service-card__icon"
+                            aria-hidden="true">auto_awesome</span>
+                        <h3 class="service-card__title">Branding</h3>
+                        <p class="service-card__desc">
+                            Developing authentic identities that tell a compelling story and build lasting emotional
+                            connections with audiences.
+                        </p>
+                        <a href="#contact" class="service-card__cta">
+                            Identity Focus <span class="material-symbols-outlined"
+                                style="font-size: 16px;">arrow_forward</span>
+                        </a>
+                    </div>
+
+                    <!-- Video Editing Card -->
+                    <div class="service-card reveal-on-scroll">
+                        <span class="material-symbols-outlined service-card__icon"
+                            aria-hidden="true">movie_filter</span>
+                        <h3 class="service-card__title">Video Editing</h3>
+                        <p class="service-card__desc">
+                            Cinematic storytelling that captures attention in seconds and leaves a permanent impression
+                            through motion design.
+                        </p>
+                        <a href="#contact" class="service-card__cta">
+                            Cinema Focus <span class="material-symbols-outlined"
+                                style="font-size: 16px;">arrow_forward</span>
+                        </a>
+                    </div>
+
+                    <!-- Graphic Design Card -->
+                    <div class="service-card reveal-on-scroll">
+                        <span class="material-symbols-outlined service-card__icon" aria-hidden="true">grading</span>
+                        <h3 class="service-card__title">Graphic Design</h3>
+                        <p class="service-card__desc">
+                            Visual excellence applied to every medium, from digital interfaces to physical assets,
+                            ensuring aesthetic consistency.
+                        </p>
+                        <a href="#contact" class="service-card__cta">
+                            Visual Focus <span class="material-symbols-outlined"
+                                style="font-size: 16px;">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Portfolio Section -->
+        <section class="portfolio" id="work">
+            <div class="container">
+                <div class="portfolio__header reveal-on-scroll">
+                    <div>
+                        <span class="eyebrow">Portfolio</span>
+                        <h2 class="portfolio__title">Selected Works</h2>
+                    </div>
+                    <a href="#work" class="portfolio__view-all">View All Projects</a>
+                </div>
+
+                <!-- Bento Grid Portfolio -->
+                <div class="bento-grid">
+                    <!-- Project 1 -->
+                    <div class="bento-item bento-item--span-8 bento-item--large reveal-on-scroll">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBy0mc8AMyT69p2yxRpfdRn0hm64LbDClORLjGvMIYkHl4tpBL9wsYctgc_7F_dxhvGORj6SgMoH6ZyB3Orjd0zSUk2LQtsH0oOD4KoQGZ1I_27kpZj3K5o_w0cN0l0m-Ayonyeo9VRxDFzJMx2k5bg3hO8BKTwjYGzgnUdlVQO6RFKKGlVdNLkbqODm_kmd4d0kiVedevd7hnMtPiTR1I7DxcQ40L2vV1aV7iQq9ZVtKpUnwMcdXROxOez0iB2DlxfDm1WO8HtOZqJ"
+                            alt="Project Alpha" class="bento-item__img">
+                        <div class="bento-item__overlay">
+                            <span class="bento-item__tag">Technology / Branding</span>
+                            <h4 class="bento-item__title">Project Luminaries</h4>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="bento-item bento-item--span-4 bento-item--square reveal-on-scroll">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuABxdEGUQ4s_8Xme7NGRNjoEhzplvlcCART99ojGQsGlFxk_52edQXeIvVmI2ZWgKctlouiL7Lealkg5KGbroPb6tFQscNmpsR-ii0uSznian4J3NUxEPpIwLdthmZuuIkBoW5xtzFIi6xg8wlU6EJiXkoR3nJFmGEyo2uLxQ3mExuvYCghzc9JoYzJi6AKAyH9KQ-PcUiGtDaU7mMKdLlU3_jF_7pYUX7kL0Zb2bXvT876BDbwNZVwE9HVxGyr9lnS74DSz-9yYUz8"
+                            alt="Project Beta" class="bento-item__img">
+                        <div class="bento-item__overlay">
+                            <span class="bento-item__tag">Art Direction</span>
+                            <h4 class="bento-item__title">Vivid Flow</h4>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="bento-item bento-item--span-4 bento-item--square reveal-on-scroll">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuACu285HswTAwbvgHms6niUEAZoxqTa0p1bjkcvKpF-Wi0DkNpZfgoaK8a-5fWNYm2e5keT_Pg1HdXpSkGdKTu_YP--OQtxGulbNRmzREe3540ddewDMUNlmdfzti_AXEF_RGRsI2HFRdz4u_ZJ7_1V9XFuKCGf4I19SUn8NPMyZtykJ2SRahn1mlB3FflJHyxOkFl4gB7igsCku9KoXuG-_2-ZjuQJLAisz7Mr-p-cPC0RByZ9sH0pRBrMUFjs1ZCHdKLqUlzv9nrg"
+                            alt="Project Gamma" class="bento-item__img">
+                        <div class="bento-item__overlay">
+                            <span class="bento-item__tag">Graphic Design</span>
+                            <h4 class="bento-item__title">Structure Zero</h4>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="bento-item bento-item--span-8 bento-item--large reveal-on-scroll">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTfzcELp-huJX5BRXcF5Vpo_J5miw2ap3L2lkY8kIhASXImJ8mYMNdU3296Eg_XiuV7WgmTnHitx_dNMZBSCNQ1LB2nvKaHWwKvcpJXaPYV0NPSnaiKSz47n51e2S0wPUvazoZhbZWKXvoZ5kD8ibWkabcEFxVdJQfwCTEYJEANAalb7zCeCX9uQahnV3baR01NY1K7V1NvyeSQWElFPYnEjbfNmRonlqrMwSriMWyClAzFUM8h9bWAiVq-p5l8F40tSqVtLRjHEwe"
+                            alt="Project Delta" class="bento-item__img">
+                        <div class="bento-item__overlay">
+                            <span class="bento-item__tag">Video Production</span>
+                            <h4 class="bento-item__title">Silent Horizon</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="contact__grid">
+                    <div>
+                        <h2 class="contact__title">Ready to start your next project?</h2>
+                        <p class="contact__desc">
+                            We're currently accepting new clients for late 2024. Reach out and let's build something
+                            remarkable together.
+                        </p>
+                        <div class="contact__info-list">
+                            <a href="mailto:hello@aether.creative" class="contact__info-item">
+                                <div class="contact__info-icon-box">
+                                    <span class="material-symbols-outlined contact__info-icon">mail</span>
+                                </div>
+                                <span class="contact__info-text">hello@aether.creative</span>
+                            </a>
+                            <a href="tel:+15550001234" class="contact__info-item">
+                                <div class="contact__info-icon-box">
+                                    <span class="material-symbols-outlined contact__info-icon">call</span>
+                                </div>
+                                <span class="contact__info-text">+1 (555) 000-1234</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <form class="contact-form" action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name" class="form-group__label">Name</label>
+                                <input type="text" id="name" name="name" class="form-group__input"
+                                    placeholder="John Doe" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-group__label">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-group__input"
+                                    placeholder="john@company.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-group__label">Project Details</label>
+                                <textarea id="message" name="message" class="form-group__textarea"
+                                    placeholder="Tell us about your brand..." rows="4" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn--primary contact-form__submit">
+                                Send Message <span class="material-symbols-outlined"
+                                    style="font-size: 18px;">send</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__branding">
+                <a href="#" class="footer__logo" aria-label="AETHER Home">
+                    <img src="./public/images/leeu-logo-removebg-preview.png" alt="AETHER Logo"
+                        class="footer__logo-img">
+                    <span class="footer__logo-text">AETHER</span>
+                </a>
+                <p class="footer__tagline">Building digital monuments for the modern era.</p>
+            </div>
+
+            <nav class="footer__links" aria-label="Footer Navigation">
+                <a href="#" class="footer__link">Privacy Policy</a>
+                <a href="#" class="footer__link">Terms</a>
+                <a href="#" class="footer__link">Careers</a>
+                <a href="#" class="footer__link">LinkedIn</a>
+                <a href="#" class="footer__link">Instagram</a>
+            </nav>
+
+            <p class="footer__copy">
+                &copy; 2024 Aether Agency. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Mobile Navigation Drawer Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileDrawer = document.getElementById('mobileDrawer');
+        const drawerClose = document.getElementById('drawerClose');
+        const drawerLinks = document.querySelectorAll('.mobile-nav-drawer__link');
+
+        function openDrawer() {
+            mobileDrawer.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDrawer() {
+            mobileDrawer.classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        menuToggle.addEventListener('click', openDrawer);
+        drawerClose.addEventListener('click', closeDrawer);
+        drawerLinks.forEach(link => link.addEventListener('click', closeDrawer));
+
+        // Reveal on scroll logic
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>
