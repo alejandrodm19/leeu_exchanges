@@ -4,9 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leeu Exchanges | Creative Agency</title>
+    <title>Leeu Digital Adventure | Creative Agency</title>
     <!-- CSS Stylesheet -->
     <link rel="stylesheet" href="./public/css/index.css">
+    <link rel="icon" href="./public/images/leeu-logo.jpeg">
 </head>
 
 <body>
@@ -15,8 +16,8 @@
     <header class="header">
         <div class="container header__container">
             <a href="#" class="header__logo" aria-label="AETHER Home">
-                <img src="./public/images/leeu-logo-removebg-preview.png" alt="AETHER Logo" class="header__logo-img">
-                <span class="header__logo-text">Leeu Exchanges</span>
+                <img src="./public/images/leeu-logo.jpeg" alt="AETHER Logo" class="header__logo-img">
+                <span class="header__logo-text">Leeu Digital Adventure</span>
             </a>
 
             <nav class="header__nav" aria-label="Main Navigation">
@@ -210,7 +211,7 @@
                     <div>
                         <h2 class="contact__title">Ready to start your next project?</h2>
                         <p class="contact__desc">
-                            We're currently accepting new clients for late 2024. Reach out and let's build something
+                            We're currently accepting new clients for late 2026. Reach out and let's build something
                             remarkable together.
                         </p>
                         <div class="contact__info-list">
@@ -218,13 +219,13 @@
                                 <div class="contact__info-icon-box">
                                     <span class="material-symbols-outlined contact__info-icon">mail</span>
                                 </div>
-                                <span class="contact__info-text">hello@aether.creative</span>
+                                <span class="contact__info-text">jdag@leeudigital.com</span>
                             </a>
                             <a href="tel:+15550001234" class="contact__info-item">
                                 <div class="contact__info-icon-box">
                                     <span class="material-symbols-outlined contact__info-icon">call</span>
                                 </div>
-                                <span class="contact__info-text">+1 (555) 000-1234</span>
+                                <span class="contact__info-text">+1 8012051439</span>
                             </a>
                         </div>
                     </div>
@@ -266,9 +267,8 @@
         <div class="container footer__grid">
             <div class="footer__branding">
                 <a href="#" class="footer__logo" aria-label="AETHER Home">
-                    <img src="./public/images/leeu-logo-removebg-preview.png" alt="AETHER Logo"
-                        class="footer__logo-img">
-                    <span class="footer__logo-text">AETHER</span>
+                    <img src="./public/images/leeu-logo.jpeg" alt="Leeu Logo" class="footer__logo-img">
+                    <span class="footer__logo-text">Leeu Digital Adventure</span>
                 </a>
                 <p class="footer__tagline">Building digital monuments for the modern era.</p>
             </div>
@@ -282,51 +282,13 @@
             </nav>
 
             <p class="footer__copy">
-                &copy; 2024 Aether Agency. All rights reserved.
+                &copy; 2026 Leeu Digital Adventure. All rights reserved.
             </p>
         </div>
     </footer>
 
     <!-- Interactive Scripts -->
-    <script>
-        // Mobile Navigation Drawer Toggle
-        const menuToggle = document.getElementById('menuToggle');
-        const mobileDrawer = document.getElementById('mobileDrawer');
-        const drawerClose = document.getElementById('drawerClose');
-        const drawerLinks = document.querySelectorAll('.mobile-nav-drawer__link');
-
-        function openDrawer() {
-            mobileDrawer.classList.add('open');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeDrawer() {
-            mobileDrawer.classList.remove('open');
-            document.body.style.overflow = '';
-        }
-
-        menuToggle.addEventListener('click', openDrawer);
-        drawerClose.addEventListener('click', closeDrawer);
-        drawerLinks.forEach(link => link.addEventListener('click', closeDrawer));
-
-        // Reveal on scroll logic
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.reveal-on-scroll').forEach((el) => {
-            observer.observe(el);
-        });
-    </script>
+    <script src="./public/js/index.js"></script>
 </body>
 
 </html>
