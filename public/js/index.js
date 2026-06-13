@@ -2,7 +2,7 @@
 const menuToggle = document.getElementById('menuToggle');
 const mobileDrawer = document.getElementById('mobileDrawer');
 const drawerClose = document.getElementById('drawerClose');
-const drawerLinks = document.querySelectorAll('.mobile-nav-drawer__link');
+const drawerLinks = document.querySelectorAll('.mobile-nav-drawer__link, .mobile-nav-drawer .btn');
 
 function openDrawer() {
     mobileDrawer.classList.add('open');
